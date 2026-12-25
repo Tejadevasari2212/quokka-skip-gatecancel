@@ -1,0 +1,7 @@
+*.o
+quokka
+*.out
+state/
+data/
+ini/*_out*
+*.zip
